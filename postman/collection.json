@@ -1,0 +1,50 @@
+{
+  "info": {
+    "name": "Node CEP OpenDataSUS",
+    "_postman_id": "11111-22222-33333",
+    "description": "Collection with the /notificacoes/:cep endpoint",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get notificacoes by CEP",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/notificacoes/01001000",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "notificacoes",
+            "01001000"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get cases by CEP",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/cases/01001000",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "cases",
+            "01001000"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
