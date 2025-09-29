@@ -25,3 +25,7 @@ For development:
 
 Run `npm test` (uses jest + supertest; tests are simple examples).
 
+Análise e Planejamento - Brenna
+Desing de API - Ytalo / Flávio
+Implementação - Ytalo / Flávio
+Finalização - Glicia
